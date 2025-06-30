@@ -4,7 +4,7 @@ CAN bus  is a communication protocol that allows multiple microcontrollers and d
 ## How it is used in this project
 
 ### Motor controller
-data[0]: ON/OFF, 0 for ON, 0 for OFF
+data[0]: ON/OFF, 0 for ON, 0 for OFF <br/>
 data[1]: Speed, Value between 0-255
 
 ### Brakes
